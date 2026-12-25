@@ -1,0 +1,10 @@
+{
+  "name": "孙尚香",
+  "description": "墨发双马尾，系着青柠色蝴蝶结。待机时会抱起粉色爱心，挥手和等待时也会送心。",
+  "spritesheet": "spritesheet.png",
+  "sprite_version": 2,
+  "cell_width": 192,
+  "cell_height": 208,
+  "frames_per_row": [6, 8, 8, 4, 5, 8, 6, 6, 6, 8, 8],
+  "neutral_cell": {"row": 0, "column": 6}
+}
